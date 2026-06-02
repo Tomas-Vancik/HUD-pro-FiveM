@@ -1,0 +1,99 @@
+body {
+    color: white;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+p {
+    margin: 0;
+    padding: 0;
+}
+
+.roboto-bold {
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+  
+
+.fa-regular,.fa-solid {
+    color: #3f9cd6;
+}
+
+.pstats {
+    display: flex;
+    position: absolute;
+    padding: 2px 5px;
+    gap: 10px;
+    width: 250px;
+    height: 20px;
+    background: #1C2833;
+    align-items: center;
+    border-radius: 50px;
+    bottom: 0.5%;
+    left: 30px;
+}
+
+
+#health {
+    width: 100px;
+    height: 5px;
+    border-radius: 10px;
+    background: white;
+}
+
+#healthBar {
+    width: 100%;
+    height: 100%;
+    background: #3f9cd6;
+    border-radius: 10px;
+}
+
+#armor {
+    width: 100px;
+    height: 5px;
+    border-radius: 10px;
+    background: white;
+}
+
+#armorBar {
+    width: 100%;
+    height: 100%;
+    background: #3f9cd6;
+    border-radius: 10px;
+}
+
+.cstats {
+    display: flex;
+    position: absolute;
+    padding: 2px 5px;
+    width: 250px;
+    height: 20px;
+    background: #1C2833;
+    align-items: center;
+    justify-content: space-evenly;
+    border-radius: 50px;
+    bottom: 20%;
+    left: 30px;
+}
+
+.cstat {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+#fuel {
+    width: 50px;
+    height: 10px;
+    border-radius: 10px;
+    background: white;
+}
+
+#fuelBar {
+    width: 100%;
+    height: 100%;
+    background: #F4D03F;
+    border-radius: 10px;
+}
